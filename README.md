@@ -2,11 +2,11 @@
 
 ### Cytometry In R
 
--Favorite Fluorophore:FITC
+- Favorite Fluorophore:FITC
 
--Previous coding Exp:Lab mate's help
+- Previous coding Exp:Lab mate's help
 
--What I hope to get from this course:A faster way to batch analysis spectra flow data
+- What I hope to get from this course:A faster way to batch analysis spectra flow data
 
 <!--
 **jyc04/jyc04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
